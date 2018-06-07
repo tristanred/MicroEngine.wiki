@@ -1,7 +1,7 @@
 # Game Engine types
 
 ## Graphical types
-Sprites (ASprite)
+Sprites ([ASprite])
 
 Text (AText)
 
@@ -16,7 +16,12 @@ Keyboard (AKeyboard)
 
 Platform interface (APlatform)
 
-## Core & Support types ##
+## Modules
+
+GameModule
+
+## Core & Support types
 Texture Repository
 
 Abstract Factory
+
