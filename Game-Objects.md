@@ -16,6 +16,8 @@ The last way is to create objects manually through the GameEngine, initialize th
 
 # Game Engine types
 
+Type names usually start with A to indicate that they are Abstract classes. They are pure virtual classes so they cannot be instanced by themselves. Backing classes must be provided in the form a collection of classes using a specific renderer or platform library. For example the engine uses the SDL library so a class ASprite will be instanced by a backing class of SDLSprite. The specific library classes are NEVER used from anywhere in the engine or from the game. It is the role of the AbstractFactory to create the types and the AbstractFactory is owned by GameEngine. That's why the GameEngine is the only entity that can return game object instances.
+
 ## Graphical types
 Sprites (ASprite)
 
