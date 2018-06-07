@@ -1,7 +1,7 @@
 # Game Engine types
 
 ## Graphical types
-Sprites ([ASprite|ASprite])
+Sprites (ASprite)
 
 Text (AText)
 
